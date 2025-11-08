@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+h1{
+    font-size: 2em;
+    color: #1eff3c;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(145deg,rgb(236, 71, 16),rgb(91, 15, 255));
+}
